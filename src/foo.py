@@ -1,0 +1,2 @@
+def myMath():
+   print("hello")
